@@ -3,6 +3,15 @@
 Each section lists the changes of one released version. The release workflow
 takes the section of a version as the notes of its GitHub release.
 
+## 0.3.1
+
+**PlantUML 1.2026.10.** The extension and the npm package
+`@nimblescape/plantuml` render with the engine 1.2026.10. Chen diagrams
+(entity-relationship diagrams with `@startchen`) now render, and `chen` is a
+diagram type of the highlighting and the completion. A formula
+(`@startmath`, `@startlatex`) now shows as its plain text instead of an error
+message, because the engine does not lay out formulas.
+
 ## 0.3.0
 
 **Export as SVG.** The new command "PlantUML: Export Diagrams as SVG" writes
